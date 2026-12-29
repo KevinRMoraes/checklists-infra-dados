@@ -27,6 +27,15 @@
    "sal": "0QFRDTdhSF/BeH5XIZUH4g==",
    "iv": "WJiUC5bCdN4tdXRy",
    "chave": "4SPP1uF+PZWiPETAvw6cQCwqqCI+uXMa2IYV57shESD/msnmR1sgVu5ksKIxgfys"
+  },
+  {
+   "login": "gestor",
+   "nome": "",
+   "emissao": "edd13eea630e685c",
+   "iteracoes": 600000,
+   "sal": "XKRnOOWaQ+l5nFwYcf4Wjw==",
+   "iv": "oO720i2BNMQYzQS5",
+   "chave": "ITGb63zPDg8ZsZ8qfkhQaPxk9Ef5Y4cItlM2qjnLZmC1Wbw+H5rtGhnTxqWT/Peu"
   }
  ]
 }
