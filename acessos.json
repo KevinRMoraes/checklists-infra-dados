@@ -18,6 +18,15 @@
    "sal": "W5VHN7eqezlqhLbUapI4ng==",
    "iv": "jhx2bSP2qJIEOsTg",
    "chave": "308PbfuSUUwnbTeMCZoB211D5sqJbw0Nz/zP5kNP/8S5LZw6RVcDc1/s81wKzkvP"
+  },
+  {
+   "login": "andre",
+   "nome": "",
+   "emissao": "92bf9e49b6389c59",
+   "iteracoes": 600000,
+   "sal": "0QFRDTdhSF/BeH5XIZUH4g==",
+   "iv": "WJiUC5bCdN4tdXRy",
+   "chave": "4SPP1uF+PZWiPETAvw6cQCwqqCI+uXMa2IYV57shESD/msnmR1sgVu5ksKIxgfys"
   }
  ]
 }
