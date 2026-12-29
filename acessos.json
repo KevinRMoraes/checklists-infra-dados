@@ -1,0 +1,14 @@
+{
+  "versao": 1,
+  "acessos": [
+    {
+      "login": "teste",
+      "nome": "Técnico de Teste",
+      "emissao": "2bcacaa9711d7ffe",
+      "iteracoes": 600000,
+      "sal": "6AvyRhpO6czGuCMXUq0I/A==",
+      "iv": "JfXGmNso8JYf6uH2",
+      "chave": "9GnGUTRU941jGibcmnVDGNNJxvb/Kt8+oDJVXC806K3xPqOPVigR1jEfa9TZoiJO"
+    }
+  ]
+}
