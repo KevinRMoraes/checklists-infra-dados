@@ -1,14 +1,23 @@
 {
-  "versao": 1,
-  "acessos": [
-    {
-      "login": "teste",
-      "nome": "Técnico de Teste",
-      "emissao": "2bcacaa9711d7ffe",
-      "iteracoes": 600000,
-      "sal": "6AvyRhpO6czGuCMXUq0I/A==",
-      "iv": "JfXGmNso8JYf6uH2",
-      "chave": "9GnGUTRU941jGibcmnVDGNNJxvb/Kt8+oDJVXC806K3xPqOPVigR1jEfa9TZoiJO"
-    }
-  ]
+ "versao": 1,
+ "acessos": [
+  {
+   "login": "teste",
+   "nome": "Técnico de Teste",
+   "emissao": "2bcacaa9711d7ffe",
+   "iteracoes": 600000,
+   "sal": "6AvyRhpO6czGuCMXUq0I/A==",
+   "iv": "JfXGmNso8JYf6uH2",
+   "chave": "9GnGUTRU941jGibcmnVDGNNJxvb/Kt8+oDJVXC806K3xPqOPVigR1jEfa9TZoiJO"
+  },
+  {
+   "login": "henrique",
+   "nome": "",
+   "emissao": "394ded5c03c7207a",
+   "iteracoes": 600000,
+   "sal": "rlKgVvhBfzif7oRqg5mxRg==",
+   "iv": "flykZOjzzzksBIiB",
+   "chave": "D/2tTDy+aPoIx6P+ST3doZ7mrPPK8xUI51DqBapYz9xABGhgPci3DRZtijAHTLTP"
+  }
+ ]
 }
