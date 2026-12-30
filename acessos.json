@@ -29,6 +29,15 @@
    "chave": "4SPP1uF+PZWiPETAvw6cQCwqqCI+uXMa2IYV57shESD/msnmR1sgVu5ksKIxgfys"
   },
   {
+   "login": "guma",
+   "nome": "",
+   "emissao": "88d98381b18a59d0",
+   "iteracoes": 600000,
+   "sal": "udF0XAtR6ebsAAU3yYrAtQ==",
+   "iv": "pX2Qgs2tobpEjNnF",
+   "chave": "MkWPL6bN5zuB2mxlvFbEoGqdYjJDnTK6+tvc6TlOjxIyMvWTl/ZOS8wymSWyDlIe"
+  },
+  {
    "login": "gestor",
    "nome": "",
    "emissao": "edd13eea630e685c",
