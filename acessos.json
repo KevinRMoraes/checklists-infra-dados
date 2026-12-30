@@ -38,6 +38,15 @@
    "chave": "MkWPL6bN5zuB2mxlvFbEoGqdYjJDnTK6+tvc6TlOjxIyMvWTl/ZOS8wymSWyDlIe"
   },
   {
+   "login": "valdemar",
+   "nome": "",
+   "emissao": "c3f8beef4b6b5bc0",
+   "iteracoes": 600000,
+   "sal": "oxzdVkmBCvvs/Ta23xbpkQ==",
+   "iv": "nxgDX4Qor4sr0Vft",
+   "chave": "mxRjepOglUGgOh/x6MnT3mzStpXShvKQq1gnn2Ipz+gnKwrYgrSgAVUJ5RGdjfum"
+  },
+  {
    "login": "gestor",
    "nome": "",
    "emissao": "edd13eea630e685c",
